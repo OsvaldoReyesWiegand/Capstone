@@ -38,4 +38,11 @@ error_mae = mean_absolute_error(y_test, predicciones)
 print("--------------------------------------------------")
 print("¡Modelo de Machine Learning entrenado con éxito!")
 print(f"KPI de Precisión (MAE): {error_mae:.2f} unidades")
+
+import joblib
+
+# Exportar el modelo entrenado para que la API lo pueda usar
+joblib.dump(modelo, 'modelo_random_forest.joblib')
+print("Archivo del modelo exportado correctamente.")
+
 print("--------------------------------------------------")
